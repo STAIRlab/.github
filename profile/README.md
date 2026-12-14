@@ -1,7 +1,7 @@
 
 #### Packages on PyPI
 
-- [`xara`](https://xara.so) Nonlinear finite element analysis through OpenSees
+- [`xara`: Nonlinear finite element analysis](https://xara.dev)
 - [`veux`](https://veux.io/) Visualization library
 - [`mdof`](https://mdof.chrystalchern.com) Optimized system identification library
 - [`sdof`](https://pypi.org/project/sdof) Optimized integration for single degree of freedom systems
