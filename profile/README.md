@@ -14,6 +14,7 @@
 
 #### Recent Publications
 
+- *Nonlinear modeling of frame members for rapid infrastructure assessment* C. M. Perez · University of California, Berkeley, 2026 [url](https://claudioperez.com/publications/perez2026nonlinear/)
 - Xinjie, Yuan, and Khalid M. Mosalam. “Prediction of the Most Fire‐sensitive Point in Building Structures with Differentiable Agents for Thermal Simulators.” Computer-Aided Civil and Infrastructure Engineering, June 18, 2025, mice.13534. [doi: `10.1111/mice.13534`](https://doi.org/10.1111/mice.13534).
 
 - Muin, S., Chern, C. and Mosalam, K.M. (2024) *‘Human–Machine Collaboration Framework for Bridge Health Monitoring’*, J. Bridge Eng., 29(7). Available at: [doi: `10.1061/JBENF2.BEENG-6587`](https://doi.org/10.1061/JBENF2.BEENG-6587).
